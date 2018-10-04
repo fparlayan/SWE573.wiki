@@ -1,4 +1,4 @@
-# CoinTweetCap Wiki
+# What is CoinTweetCap?
 
 CoinTweetCap is an open source project which ranks cryptocurrencies by their popularity on twitter.
 
