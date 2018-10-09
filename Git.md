@@ -1,8 +1,3 @@
-# The basics
-Git is a collection of command line utilities that track and record changes in files (most often source code, but you can track anything you wish). With it you can restore old versions of your project, compare, analyze, merge changes and more. This process is referred to as version control. There are a number of version control systems that do this job. You may have heard some of them - SVN, Mercurial, Perforce, CVS, Bitkeeper and more.
-
-Git is decentralized, which means that it doesn't depend on a central server to keep old versions of your files. Instead it works fully locally by storing this data as a folder on your hard drive, which we call a repository. However you can store a copy of your repository online, which makes it easy for multiple people to collaborate and work on the same code. This is what websites like GitHub and BitBucket are used for.
-
 ## 1. Installing Git
 Installing Git on your machine is straightforward:
 
@@ -82,16 +77,14 @@ To create a new commit we need to have at least one change added to the staging 
 
 This will create a new commit with all the changes from the staging area (adding hello.txt). The -m "Initial commmit" part is a custom user-written description that summarizes the changes done in that commit. It is considered a good practice to commit often and always write meaningful commit messages.
 
-# Remote repositories
-
-## 1. Connecting to a remote repository - `git remote add`
+## 7. Connecting to a remote repository - `git remote add`
 To link our local repository with the one on GitHub, we execute the following line in the terminal:
 
 `$ git remote add origin https://github.com/example`
 
 A project may have many remote repositories at the same time. To be able to tell them apart we give them different names. Traditionally the main remote repository in git is called origin.
 
-## 2. Uploading to a server - `git push`
+## 8. Uploading to a server - `git push`
 Now it's time to transfer our local commits to the server. This process is called a push, and is done every time we want to update the remote repository.
 
 The Git command to do this is git push and takes two parameters - the name of the remote repo (we called ours origin) and the branch to push to (master is the default branch for every repo).
@@ -106,14 +99,14 @@ The Git command to do this is git push and takes two parameters - the name of th
 
 Depending on the service you're using, you will need to authenticate yourself for the push to go through. If everything was done correctly, when you go in your web browser to the remote repository created earlier, hello.txt should be available there.
 
-## 3. Cloning a repository - git clone
+## 9. Cloning a repository - git clone
 At this point, people can see and browse through your remote repository on Github. They can download it locally and have a fully working copy of your project with the git clone command:
 
 `$ git clone https://github.com/tutorialzine/awesome-project.git`
 
 A new local respository is automatically created, with the github version configured as a remote.
 
-## 4. Getting changes from a server - git pull
+## 10. Getting changes from a server - git pull
 If you make updates to your repository, people can download your changes with a single command - pull:
 
 `$ git pull origin master`
