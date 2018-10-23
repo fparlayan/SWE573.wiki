@@ -50,4 +50,4 @@
 ## Start tracking tweets for keywords
 
 `FilterQuery tweetFilterQuery = new FilterQuery();
-        tweetFilterQuery.track(String.valueOf(YourKeywordForTweets));`
+        tweetFilterQuery.track(String.valueOf(YourKeywordListForTweets));`
