@@ -1,8 +1,8 @@
-- Twitter API must be used.
-- Cryptocurrency names and tickers must be queried for last 24 hours, 1 week and 1 month.
+- Twitter Stream API must be used.
+- All tweets which contains defined cryptocurrencies keywords must be tracked.
 - Results must be recorded to database.
-- The change of mentions for each coin must calculated for each day.
-- In the main page all coins must listed according to the number of mentions last 24 hours.
-- In the main page the change of tweets and must be shown.
+- Total tweets count and changes must be shown.
+- In the main page all coins must sorted according to the number of tweets last 24 hours.
+- In the main page the change of tweets and must be shown for last 1 hour.
 - In coin details page must be graphs for number of tweets and price.
 
