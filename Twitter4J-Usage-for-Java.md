@@ -47,7 +47,7 @@
             }
         });`
 
-Start tracking tweets for keywords
+## Start tracking tweets for keywords
 
 `FilterQuery tweetFilterQuery = new FilterQuery();
         tweetFilterQuery.track(String.valueOf(YourKeywordForTweets));`
