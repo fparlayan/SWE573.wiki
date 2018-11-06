@@ -1,8 +1,9 @@
-- Twitter Stream API must be used.
-- All tweets which contains defined cryptocurrencies keywords must be tracked.
-- Results must be recorded to database.
-- Total tweets count and changes must be shown.
-- In the main page all coins must sorted according to the number of tweets last 24 hours.
-- In the main page the change of tweets and must be shown for last 1 hour.
-- In coin details page must be graphs for number of tweets and price.
+## Functional Requirements
+
+   1. The system shall use Twitter API.
+   2. The system shall show number of tweets for a cryptocurrency for a specific time interval.
+   3. The system shall show cryptocurrency prices for the specific time.
+   4. The system shall show the change of tweet counts with given two time intervals.
+   5. The system shall show the number of tweets and price in a graph with a 1 hour frequency.
+   6. The system shall sort cryptocurrency according to total tweet last 24 hours.
 
