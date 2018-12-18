@@ -50,4 +50,16 @@
 
 | Task | Duration | Type of work |
 |     :---:    |     :---:      |     :---:     |
-| Created Index page of project   | 2 hours       | research |
+| Created Index page of project   | 2 hours       | developing |
+
+## Week 9
+
+| Task | Duration | Type of work |
+|     :---:    |     :---:      |     :---:     |
+| Created Coin page | 2 hours       | developing |
+
+## Week 10
+
+| Task | Duration | Type of work |
+|     :---:    |     :---:      |     :---:     |
+| Created Tweet-Price Chart | 2 hours       | developing |
