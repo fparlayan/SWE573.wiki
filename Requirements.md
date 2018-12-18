@@ -12,3 +12,8 @@
    10. The system shall use HitBTC API to fetch cryptocurrency prices.
 
 
+## Non-Functional Requirements
+
+   1. The system shall be user friendly.
+   2. The system shall response in a reasonable time.
+   3. The system uptime shall be 99%.
