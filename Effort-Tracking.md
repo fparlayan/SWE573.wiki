@@ -33,3 +33,21 @@
 |     :---:    |     :---:      |     :---:     |
 | Implemented hitbtc API to get coin prices      | 2 hours       | developing|
 | Added prices to the tweets    |  1 hours     | developing |
+
+## Week 6
+
+| Task | Duration | Type of work |
+|     :---:    |     :---:      |     :---:     |
+| Learned how to use Dygraph    | 2 hours       | research |
+
+## Week 7
+
+| Task | Duration | Type of work |
+|     :---:    |     :---:      |     :---:     |
+| Learn Gentelella Theme  | 2 hours       | research |
+
+## Week 8
+
+| Task | Duration | Type of work |
+|     :---:    |     :---:      |     :---:     |
+| Created Index page of project   | 2 hours       | research |
